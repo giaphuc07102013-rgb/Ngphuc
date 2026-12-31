@@ -1,1 +1,14 @@
 
+{
+  "schemaVersion": 1,
+  "id": "ngphuc",
+  "version": "1.0.0",
+  "name": "ngphuc",
+  "environment": "client",
+  "entrypoints": { "client": ["com.ngphuc.NgphucClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  }
+}
